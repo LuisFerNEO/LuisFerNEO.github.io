@@ -243,7 +243,7 @@ section{position:relative;z-index:1;padding:80px 24px;text-align:center;}
 function enviarWhatsApp() {
   let nombre = prompt("Ingresa tu nombre y con quien vas:");
   if (nombre) {
-    let mensaje = encodeURIComponent("confirmo asistencia (" + nombre + ")");
+    let mensaje = encodeURIComponent("Confirmo Asistencia (" + nombre + ")");
     let url = "https://wa.me/573108043201?text=" + mensaje;
     window.open(url, "_blank");
   }
